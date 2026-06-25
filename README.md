@@ -4,7 +4,7 @@
 
 > 本项目为深圳大学《人工智能》课程实验作品。
 
-![检测效果](results/result_aerial.jpg)
+![检测效果](result_aerial.jpg)
 
 ---
 
